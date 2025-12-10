@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Банан Pro 17 — Официальный сайт</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=SF+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Банан Store</div>
+            <ul>
+                <li><a href="#">Pro 17</a></li>
+                <li><a href="#">Pro Max</a></li>
+                <li><a href="#">Banana Air</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="product-page">
+        <section class="hero">
+            <h1 class="product-title">Банан Pro 17</h1>
+            <p class="tagline">Больше энергии. Больше калия. Просто Банан.</p>
+        </section>
+
+        <section class="product-view">
+            <div class="image-container">
+                <img id="banana-image" src="https://via.placeholder.com/600x400?text=Банан+Pro+17" alt="Банан Pro 17">
+                <div class="color-options">
+                    <button class="color-swatch yellow selected" data-color="желтый" onclick="changeColor('желтый')"></button>
+                    <button class="color-swatch green" data-color="зеленый" onclick="changeColor('зеленый')"></button>
+                    <button class="color-swatch brown" data-color="коричневый" onclick="changeColor('коричневый')"></button>
+                </div>
+            </div>
+
+            <div class="specs-summary">
+                <h2>Основные характеристики</h2>
+
+                <div class="price">
+                    <span>от 499 руб.</span>
+                </div>
+
+                <div class="config-options">
+                    <label for="storage">Объем Калия:</label>
+                    <select id="storage">
+                        <option value="400mg">400 мг (Базовый)</option>
+                        <option value="600mg">600 мг (Pro)</option>
+                        <option value="800mg">800 мг (Ultra)</option>
+                    </select>
+                </div>
+
+                <button class="buy-button">Купить Банан</button>
+
+                <div class="shipping-info">
+                    Бесплатная доставка при заказе от трех плодов.
+                </div>
+            </div>
+        </section>
+
+        <section class="detailed-specs">
+            <h2>Полные технические характеристики</h2>
+
+            <table class="specs-table">
+                <thead>
+                    <tr>
+                        <th>Категория</th>
+                        <th>Банан Pro 17</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>**Дисплей (Оболочка)**</td>
+                        <td>Глянцевый AMOLED-подобный, 100% биоразлагаемость</td>
+                    </tr>
+                    <tr>
+                        <td>**"Процессор" (Фруктоза Core)**</td>
+                        <td>A17 Bionic (Banana) с 6 ядрами. До 40% быстрее созревает.</td>
+                    </tr>
+                    <tr>
+                        <td>**Размер (Диагональ)**</td>
+                        <td>Средний: 17 см (+- 1 см "Банановое отклонение")</td>
+                    </tr>
+                    <tr>
+                        <td>**Калий (Память)**</td>
+                        <td>Конфигурации 400 мг, 600 мг, 800 мг.</td>
+                    </tr>
+                    <tr>
+                        <td>**"Аккумулятор" (Срок хранения)**</td>
+                        <td>До 14 дней в оптимальных условиях.</td>
+                    </tr>
+                    <tr>
+                        <td>**Камера (Фотогеничность)**</td>
+                        <td>Съемка только в режиме "Селфи с бананом".</td>
+                    </tr>
+                    <tr>
+                        <td>**ОС (Операционная Система)**</td>
+                        <td>BananaOS 17.0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

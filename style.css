@@ -1,0 +1,208 @@
+
+
+/* Используем универсальный шрифт, похожий на Apple San Francisco (SF Pro) */
+body {
+    font-family: 'SF Pro', 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+    color: #1d1d1f;
+}
+
+header {
+    background-color: #fff;
+    border-bottom: 1px solid #eaeaef;
+    padding: 14px 0;
+}
+
+nav {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #424245;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+/* Основной контент */
+.product-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.product-title {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 24px;
+    color: #6e6e73;
+}
+
+/* Секция Продукта (Картинка и Цена/Конфигурация) */
+.product-view {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 80px;
+}
+
+.image-container {
+    flex: 1;
+    text-align: center;
+}
+
+#banana-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.specs-summary {
+    flex: 1;
+    padding-top: 20px;
+}
+
+.specs-summary h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.config-options label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.config-options select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d2d2d7;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    font-size: 16px;
+    background-color: #fff;
+}
+
+.buy-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #007aff; /* Классический синий цвет */
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.buy-button:hover {
+    background-color: #0066cc;
+}
+
+.shipping-info {
+    margin-top: 20px;
+    font-size: 14px;
+    text-align: center;
+    color: #6e6e73;
+}
+
+/* Выбор цвета */
+.color-options {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.color-swatch {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 3px solid transparent;
+    cursor: pointer;
+    transition: border-color 0.2s;
+    outline: none;
+    padding: 0;
+}
+
+.color-swatch.selected {
+    border-color: #007aff;
+}
+
+.color-swatch.yellow { background-color: #ffe817; } /* Золотистый Желтый */
+.color-swatch.green { background-color: #3b7b25; }  /* Травяной Зеленый */
+.color-swatch.brown { background-color: #7b5925; }  /* Шоколадный Коричневый */
+
+
+/* Подробные характеристики */
+.detailed-specs {
+    margin-top: 40px;
+    padding: 40px 0;
+    border-top: 1px solid #d2d2d7;
+}
+
+.detailed-specs h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.specs-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.specs-table th, .specs-table td {
+    padding: 18px 0;
+    text-align: left;
+    border-bottom: 1px solid #eaeaef;
+}
+
+.specs-table th {
+    background-color: #f7f7f7;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.specs-table td:first-child {
+    font-weight: 600;
+    width: 40%; /* Для лучшего выравнивания */
+}
